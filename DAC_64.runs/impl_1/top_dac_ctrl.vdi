@@ -19,3 +19,11 @@ Design is defaulting to constrset: constrs_1
 INFO: [Device 21-403] Loading part xc7a35tfgg484-2
 INFO: [Project 1-454] Reading design checkpoint 'e:/vivado project/DAC_64_2.0/DAC_64.gen/sources_1/ip/clk_wiz_0/clk_wiz_0.dcp' for cell 'u_clk_wiz_0'
 INFO: [Project 1-454] Reading design checkpoint 'e:/vivado project/DAC_64_2.0/DAC_64.gen/sources_1/ip/sine_rom_12bit/sine_rom_12bit.dcp' for cell 'DDS_CHIPS[0].u_dds/u_sine_rom'
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.182 . Memory (MB): peak = 940.410 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 870 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2023.2
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Parsing XDC File [e:/vivado project/DAC_64_2.0/DAC_64.gen/sources_1/ip/clk_wiz_0/clk_wiz_0_board.xdc] for cell 'u_clk_wiz_0/inst'
+Finished Parsing XDC File [e:/vivado project/DAC_64_2.0/DAC_64.gen/sources_1/ip/clk_wiz_0/clk_wiz_0_board.xdc] for cell 'u_clk_wiz_0/inst'
+Parsing XDC File [e:/vivado project/DAC_64_2.0/DAC_64.gen/sources_1/ip/clk_wiz_0/clk_wiz_0.xdc] for cell 'u_clk_wiz_0/inst'
