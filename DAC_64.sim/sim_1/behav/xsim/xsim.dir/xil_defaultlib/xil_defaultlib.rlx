@@ -1,0 +1,13 @@
+0.7
+2020.2
+Oct 13 2023
+20:47:58
+E:/vivado project/DAC_64_2.0/DAC_64.gen/sources_1/ip/sine_rom_12bit/sim/sine_rom_12bit.v,1779284287,verilog,,E:/vivado project/DAC_64_2.0/DAC_64.srcs/sources_1/new/cmd_parser.v,,sine_rom_12bit,,,,,,,,
+E:/vivado project/DAC_64_2.0/DAC_64.sim/sim_1/behav/xsim/glbl.v,1697210495,verilog,,,,glbl,,,,,,,,
+E:/vivado project/DAC_64_2.0/DAC_64.srcs/sim_1/new/tb_dac_ctrl.v,1781061981,verilog,,,,tb_dac_ctrl,,,,,,,,
+E:/vivado project/DAC_64_2.0/DAC_64.srcs/sources_1/new/cmd_parser.v,1781059965,verilog,,E:/vivado project/DAC_64_2.0/DAC_64.srcs/sources_1/new/dds_multi_channel_12bit.v,,cmd_parser,,,,,,,,
+E:/vivado project/DAC_64_2.0/DAC_64.srcs/sources_1/new/dds_multi_channel_12bit.v,1781059757,verilog,,E:/vivado project/DAC_64_2.0/DAC_64.srcs/sources_1/new/tlv5610_spi_8x.v,,dds_multi_channel_12bit,,,,,,,,
+E:/vivado project/DAC_64_2.0/DAC_64.srcs/sources_1/new/tlv5610_spi_8x.v,1780742826,verilog,,E:/vivado project/DAC_64_2.0/DAC_64.srcs/sources_1/new/top_dac_ctrl.v,,tlv5610_spi_8x,,,,,,,,
+E:/vivado project/DAC_64_2.0/DAC_64.srcs/sources_1/new/top_dac_ctrl.v,1781063132,verilog,,E:/vivado project/DAC_64_2.0/DAC_64.srcs/sources_1/new/uart_rx.v,,top_dac_ctrl,,,,,,,,
+E:/vivado project/DAC_64_2.0/DAC_64.srcs/sources_1/new/uart_rx.v,1779350943,verilog,,E:/vivado project/DAC_64_2.0/DAC_64.srcs/sources_1/new/uart_tx.v,,uart_rx,,,,,,,,
+E:/vivado project/DAC_64_2.0/DAC_64.srcs/sources_1/new/uart_tx.v,1781011260,verilog,,E:/vivado project/DAC_64_2.0/DAC_64.srcs/sim_1/new/tb_dac_ctrl.v,,uart_tx,,,,,,,,

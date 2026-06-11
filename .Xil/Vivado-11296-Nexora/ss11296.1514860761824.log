@@ -1,0 +1,23 @@
+srcscan starts
+INFO: analyzing module cmd_parser (VERI-9002)
+INFO: analyzing module dds_multi_channel_12bit (VERI-9002)
+INFO: analyzing module tb_dac_ctrl (VERI-9002)
+INFO: analyzing module tlv5610_spi_8x (VERI-9002)
+INFO: analyzing module top_dac_ctrl (VERI-9002)
+INFO: analyzing module uart_rx (VERI-9002)
+INFO: analyzing module uart_tx (VERI-9002)
+Listing tops:
+VeriTop library:xil_defaultlib mod:tb_dac_ctrl
+END of tops
+E:/vivado project/DAC_64/DAC_64.srcs/sim_1/new/tb_dac_ctrl.v(3): INFO: compiling module 'tb_dac_ctrl_default' (VERI-1018)
+E:/vivado project/DAC_64/DAC_64.srcs/sources_1/new/dds_multi_channel_12bit.v(84): WARNING: Module <sine_rom_12bit> not found while processing module instance <u_sine_rom> (VERI-1063)
+ModName: dds_multi_channel_12bit(CH_OFFSET=0)
+ModName: dds_multi_channel_12bit(CH_OFFSET=16)
+ModName: dds_multi_channel_12bit(CH_OFFSET=24)
+ModName: dds_multi_channel_12bit(CH_OFFSET=32)
+ModName: dds_multi_channel_12bit(CH_OFFSET=40)
+ModName: dds_multi_channel_12bit(CH_OFFSET=48)
+ModName: dds_multi_channel_12bit(CH_OFFSET=56)
+ModName: dds_multi_channel_12bit(CH_OFFSET=8)
+BaseName dds_multi_channel_12bit has 8 entries
+srcscan exits with return value 0

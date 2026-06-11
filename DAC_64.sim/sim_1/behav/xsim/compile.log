@@ -1,0 +1,16 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "E:/vivado project/DAC_64_2.0/DAC_64.gen/sources_1/ip/sine_rom_12bit/sim/sine_rom_12bit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module sine_rom_12bit
+INFO: [VRFC 10-2263] Analyzing Verilog file "E:/vivado project/DAC_64_2.0/DAC_64.srcs/sources_1/new/cmd_parser.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cmd_parser
+INFO: [VRFC 10-2263] Analyzing Verilog file "E:/vivado project/DAC_64_2.0/DAC_64.srcs/sources_1/new/dds_multi_channel_12bit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module dds_multi_channel_12bit
+INFO: [VRFC 10-2263] Analyzing Verilog file "E:/vivado project/DAC_64_2.0/DAC_64.srcs/sources_1/new/tlv5610_spi_8x.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tlv5610_spi_8x
+INFO: [VRFC 10-2263] Analyzing Verilog file "E:/vivado project/DAC_64_2.0/DAC_64.srcs/sources_1/new/top_dac_ctrl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module top_dac_ctrl
+INFO: [VRFC 10-2263] Analyzing Verilog file "E:/vivado project/DAC_64_2.0/DAC_64.srcs/sources_1/new/uart_rx.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module uart_rx
+INFO: [VRFC 10-2263] Analyzing Verilog file "E:/vivado project/DAC_64_2.0/DAC_64.srcs/sources_1/new/uart_tx.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module uart_tx
+INFO: [VRFC 10-2263] Analyzing Verilog file "E:/vivado project/DAC_64_2.0/DAC_64.srcs/sim_1/new/tb_dac_ctrl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_dac_ctrl
