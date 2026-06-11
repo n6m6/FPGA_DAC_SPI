@@ -1,0 +1,8 @@
+ssrcscan startsINFO: analyzing module cmd_parser (VERI-9002)
+INFO: analyzing module dds_multi_channel_12bit (VERI-9002)
+INFO: analyzing module tlv5610_spi_8x (VERI-9002)
+INFO: analyzing module uart_rx (VERI-9002)
+INFO: analyzing module uart_tx (VERI-9002)
+INFO: analyzing module top_dac_ctrl (VERI-9002)
+C:/Users/35053/AppData/Local/Temp/VivadoEditorAssist15221249331339088346.tmp(122): INFO: undeclared symbol 'phase_comp_cycles', assumed default net type 'wire' (VERI-2561)
+srcscan exits with return value 0

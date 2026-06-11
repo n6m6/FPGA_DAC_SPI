@@ -71,9 +71,7 @@ proc create_report { reportName command } {
 }
 OPTRACE "synth_1" START { ROLLUP_AUTO }
 set_param checkpoint.writeSynthRtdsInDcp 1
-set_param chipscope.maxJobs 4
-set_param synth.incrementalSynthesisCache {E:/vivado project/DAC_64_2.0/.Xil/Vivado-219108-Nexora/incrSyn}
-set_param xicom.use_bs_reader 1
+set_param synth.incrementalSynthesisCache {E:/vivado project/DAC_64_2.0/.Xil/Vivado-208980-Nexora/incrSyn}
 set_msg_config -id {Synth 8-256} -limit 10000
 set_msg_config -id {Synth 8-638} -limit 10000
 OPTRACE "Creating in-memory project" START { }
@@ -85,7 +83,7 @@ set_param synth.vivado.isSynthRun true
 set_msg_config -source 4 -id {IP_Flow 19-2162} -severity warning -new_severity info
 set_property webtalk.parent_dir {E:/vivado project/DAC_64_2.0/DAC_64.cache/wt} [current_project]
 set_property parent.project_path {E:/vivado project/DAC_64_2.0/DAC_64.xpr} [current_project]
-set_property XPM_LIBRARIES XPM_MEMORY [current_project]
+set_property XPM_LIBRARIES {XPM_CDC XPM_MEMORY} [current_project]
 set_property default_lib xil_defaultlib [current_project]
 set_property target_language Verilog [current_project]
 set_property ip_output_repo {e:/vivado project/DAC_64_2.0/DAC_64.cache/ip} [current_project]
@@ -103,6 +101,11 @@ read_verilog -library xil_defaultlib {
 }
 read_ip -quiet {{E:/vivado project/DAC_64_2.0/DAC_64.srcs/sources_1/ip/sine_rom_12bit/sine_rom_12bit.xci}}
 set_property used_in_implementation false [get_files -all {{e:/vivado project/DAC_64_2.0/DAC_64.gen/sources_1/ip/sine_rom_12bit/sine_rom_12bit_ooc.xdc}}]
+
+read_ip -quiet {{E:/vivado project/DAC_64_2.0/DAC_64.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci}}
+set_property used_in_implementation false [get_files -all {{e:/vivado project/DAC_64_2.0/DAC_64.gen/sources_1/ip/clk_wiz_0/clk_wiz_0_board.xdc}}]
+set_property used_in_implementation false [get_files -all {{e:/vivado project/DAC_64_2.0/DAC_64.gen/sources_1/ip/clk_wiz_0/clk_wiz_0.xdc}}]
+set_property used_in_implementation false [get_files -all {{e:/vivado project/DAC_64_2.0/DAC_64.gen/sources_1/ip/clk_wiz_0/clk_wiz_0_ooc.xdc}}]
 
 OPTRACE "Adding files" END { }
 # Mark all dcp files as not used in implementation to prevent them from being

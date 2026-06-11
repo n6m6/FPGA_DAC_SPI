@@ -1,11 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<GenRun Id="synth_1" LaunchPart="xc7a35tfgg484-2" LaunchTime="1781104692" LaunchIncrCheckpoint="$PSRCDIR/utils_1/imports/synth_1/top_dac_ctrl.dcp">
+<GenRun Id="synth_1" LaunchPart="xc7a35tfgg484-2" LaunchTime="1781161523" LaunchIncrCheckpoint="$PSRCDIR/utils_1/imports/synth_1/top_dac_ctrl.dcp">
   <File Type="PA-TCL" Name="top_dac_ctrl.tcl"/>
+  <File Type="RDS-PROPCONSTRS" Name="top_dac_ctrl_drc_synth.rpt"/>
   <File Type="REPORTS-TCL" Name="top_dac_ctrl_reports.tcl"/>
   <File Type="RDS-RDS" Name="top_dac_ctrl.vds"/>
   <File Type="RDS-UTIL" Name="top_dac_ctrl_utilization_synth.rpt"/>
   <File Type="RDS-UTIL-PB" Name="top_dac_ctrl_utilization_synth.pb"/>
   <File Type="RDS-DCP" Name="top_dac_ctrl.dcp"/>
+  <File Type="VDS-TIMINGSUMMARY" Name="top_dac_ctrl_timing_summary_synth.rpt"/>
+  <File Type="VDS-TIMING-PB" Name="top_dac_ctrl_timing_summary_synth.pb"/>
   <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1" RelGenDir="$PGENDIR/sources_1">
     <Filter Type="Srcs"/>
     <File Path="$PSRCDIR/sources_1/new/cmd_parser.v">
@@ -94,4 +97,5 @@
     <Step Id="synth_design"/>
   </Strategy>
   <BlockFileSet Type="BlockSrcs" Name="sine_rom_12bit"/>
+  <BlockFileSet Type="BlockSrcs" Name="clk_wiz_0"/>
 </GenRun>

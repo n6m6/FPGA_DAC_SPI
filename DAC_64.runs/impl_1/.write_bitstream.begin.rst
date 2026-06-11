@@ -1,5 +1,0 @@
-<?xml version="1.0"?>
-<ProcessHandle Version="1" Minor="0">
-    <Process Command=".planAhead." Owner="35053" Host="NEXORA" Pid="163056">
-    </Process>
-</ProcessHandle>
